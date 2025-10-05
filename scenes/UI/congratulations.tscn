@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3 uid="uid://bb5bdmlrsrxj8"]
+
+[ext_resource type="Script" uid="uid://q0rtw5sgti6y" path="res://scenes/UI/congratulations.gd" id="1_k8fvh"]
+[ext_resource type="Texture2D" uid="uid://cujfk005ut08c" path="res://UIAssets/congratulations/gradbg.png" id="1_p8qmr"]
+[ext_resource type="Texture2D" uid="uid://0gkbsy2q8kf" path="res://UIAssets/congratulations/gradrect.png" id="2_5rnrf"]
+[ext_resource type="Texture2D" uid="uid://bqffag6v321tb" path="res://UIAssets/congratulations/gotohomegrad.png" id="4_k8fvh"]
+[ext_resource type="Texture2D" uid="uid://cjdpwifl0ah73" path="res://UIAssets/Congratulations You finished Level 3.png" id="5_k8fvh"]
+
+[node name="Congratulations" type="Node"]
+script = ExtResource("1_k8fvh")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_p8qmr")
+
+[node name="Gradrect" type="Sprite2D" parent="."]
+position = Vector2(571, 353)
+scale = Vector2(0.7984617, 0.7984617)
+texture = ExtResource("2_5rnrf")
+
+[node name="congra" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="congra"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 411.0
+offset_top = 404.0
+offset_right = 745.0
+offset_bottom = 498.0
+texture = ExtResource("4_k8fvh")
+
+[node name="CongratulationsYouFinishedLevel3" type="Sprite2D" parent="."]
+position = Vector2(578, 268)
+texture = ExtResource("5_k8fvh")
+
+[connection signal="pressed" from="congra" to="." method="_on_congra_pressed"]

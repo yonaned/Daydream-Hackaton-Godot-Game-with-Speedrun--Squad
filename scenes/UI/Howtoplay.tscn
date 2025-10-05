@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://fpr83a6t7ytd"]
+
+[ext_resource type="Texture2D" uid="uid://bcjgdys8s2knx" path="res://UIAssets/howtoplay/howtoplaybg.png" id="1_m54o7"]
+[ext_resource type="Script" uid="uid://lgn04ed4mwie" path="res://scenes/UI/howtoplay.gd" id="1_n2dhc"]
+[ext_resource type="Texture2D" uid="uid://bp5xi106r3675" path="res://UIAssets/howtoplay/rect.png" id="2_acl4b"]
+[ext_resource type="Texture2D" uid="uid://bdg1sum1ru0do" path="res://UIAssets/howtoplay/howtoplaytxt.png" id="3_apcgy"]
+[ext_resource type="Texture2D" uid="uid://b46ajvrs71rxo" path="res://UIAssets/howtoplay/back.png" id="4_n2dhc"]
+[ext_resource type="Texture2D" uid="uid://ds0cjg3iulen2" path="res://UIAssets/→ to move left or right.  Avoid fire — touching it costs 1 life.  Watch out for mushrooms_ hitting them from the side loses a life, but jumping on them from above destroys them!.png" id="6_vh6bl"]
+
+[node name="Howtoplay" type="Node"]
+script = ExtResource("1_n2dhc")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_m54o7")
+
+[node name="Rect" type="Sprite2D" parent="."]
+position = Vector2(583, 324)
+scale = Vector2(0.87692297, 0.87692314)
+texture = ExtResource("2_acl4b")
+
+[node name="Howtoplaytxt" type="Sprite2D" parent="."]
+position = Vector2(570, 156)
+texture = ExtResource("3_apcgy")
+
+[node name="back" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="back"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 221.0
+offset_top = 482.0
+offset_right = 337.0
+offset_bottom = 542.0
+texture = ExtResource("4_n2dhc")
+
+[node name="→ToMoveLeftOrRight_AvoidFire—TouchingItCosts1Life_WatchOutForMushroomsHittingThemFromTheSideLosesALife,ButJumpingOnThemFromAboveDestroysThem!" type="Sprite2D" parent="."]
+position = Vector2(593, 330)
+scale = Vector2(0.8732877, 0.8732877)
+texture = ExtResource("6_vh6bl")
+
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]

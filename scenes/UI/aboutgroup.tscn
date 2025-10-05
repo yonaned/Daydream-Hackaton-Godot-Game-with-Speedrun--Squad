@@ -1,0 +1,56 @@
+[gd_scene load_steps=9 format=3 uid="uid://cw658jpelo0vc"]
+
+[ext_resource type="Texture2D" uid="uid://bjvv4gfsrwqdw" path="res://UIAssets/aboutgroup/aboutbg.png" id="1_68b3w"]
+[ext_resource type="Script" uid="uid://jxctcfc2jn31" path="res://scenes/UI/aboutgroup.gd" id="1_smj3c"]
+[ext_resource type="Texture2D" uid="uid://b11nc2kdutmev" path="res://UIAssets/aboutgroup/Group 5.png" id="2_ed3ak"]
+[ext_resource type="Texture2D" uid="uid://bs7vjmr1xjfc6" path="res://UIAssets/aboutgroup/Speed Run Squad Team.png" id="3_smj3c"]
+[ext_resource type="Texture2D" uid="uid://bciiiaq40icsm" path="res://UIAssets/aboutgroup/yosen.png" id="4_bs0ix"]
+[ext_resource type="Texture2D" uid="uid://bkmy0m6vyce01" path="res://UIAssets/aboutgroup/fanuel.png" id="5_vbm00"]
+[ext_resource type="Texture2D" uid="uid://ne0ifu20sh00" path="res://UIAssets/aboutgroup/yoseph.png" id="6_x7rfu"]
+[ext_resource type="Texture2D" uid="uid://dmoqjqdnqptb5" path="res://UIAssets/aboutgroup/Back.png" id="7_kskng"]
+
+[node name="Aboutgroup" type="Node"]
+script = ExtResource("1_smj3c")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_68b3w")
+
+[node name="Group5" type="Sprite2D" parent="."]
+position = Vector2(614, 322)
+texture = ExtResource("2_ed3ak")
+
+[node name="SpeedRunSquadTeam" type="Sprite2D" parent="."]
+position = Vector2(597, 119)
+texture = ExtResource("3_smj3c")
+
+[node name="Yosen" type="Sprite2D" parent="."]
+position = Vector2(380, 268)
+texture = ExtResource("4_bs0ix")
+
+[node name="Fanuel" type="Sprite2D" parent="."]
+position = Vector2(823, 272)
+texture = ExtResource("5_vbm00")
+
+[node name="Yoseph" type="Sprite2D" parent="."]
+position = Vector2(624, 407)
+texture = ExtResource("6_x7rfu")
+
+[node name="backbutton" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="backbutton"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 204.0
+offset_top = 523.0
+offset_right = 320.0
+offset_bottom = 583.0
+texture = ExtResource("7_kskng")
+
+[connection signal="pressed" from="backbutton" to="." method="_on_backbutton_pressed"]

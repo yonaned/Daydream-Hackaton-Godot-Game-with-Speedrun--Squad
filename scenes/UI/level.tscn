@@ -1,0 +1,121 @@
+[gd_scene load_steps=9 format=3 uid="uid://cr037c10jy2bg"]
+
+[ext_resource type="Script" uid="uid://ckfa3mcqrfk70" path="res://scenes/UI/level.gd" id="1_gxgwp"]
+[ext_resource type="Texture2D" uid="uid://d3qgwy15w4oym" path="res://UIAssets/level/levelbg.png" id="1_o7nn8"]
+[ext_resource type="Texture2D" uid="uid://022xqyqhujyc" path="res://UIAssets/level/Group 5.png" id="2_73bft"]
+[ext_resource type="Texture2D" uid="uid://caaj7ceh177h7" path="res://UIAssets/level/Select A Level.png" id="3_gxgwp"]
+[ext_resource type="Texture2D" uid="uid://g2l1pah4rg6t" path="res://UIAssets/level/levelbtn1.png" id="4_q0sv6"]
+[ext_resource type="Texture2D" uid="uid://de61ndf6t7l0o" path="res://UIAssets/level/levelbtn2.png" id="5_1uo5n"]
+[ext_resource type="Texture2D" uid="uid://bqggg0cp6bgqk" path="res://UIAssets/level/levelbtn3.png" id="6_6gx38"]
+[ext_resource type="Texture2D" uid="uid://cvmsh4fshtq2e" path="res://UIAssets/level/levelaback.png" id="13_lij00"]
+
+[node name="Level" type="Node"]
+script = ExtResource("1_gxgwp")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_o7nn8")
+
+[node name="Group5" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(609, 334)
+scale = Vector2(0.9237992, 0.91999996)
+texture = ExtResource("2_73bft")
+
+[node name="SelectALevel" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(579, 124)
+texture = ExtResource("3_gxgwp")
+
+[node name="back" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="back"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 176.0
+offset_top = 514.0
+offset_right = 292.0
+offset_bottom = 574.0
+texture = ExtResource("13_lij00")
+
+[node name="Level1" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="Level1"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 214.0
+offset_top = 200.0
+offset_right = 570.8085
+offset_bottom = 330.0
+texture = ExtResource("4_q0sv6")
+
+[node name="Level2" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="Level2"]
+layout_mode = 0
+offset_left = 631.0
+offset_top = 204.0
+offset_right = 980.7341
+offset_bottom = 329.0
+texture = ExtResource("5_1uo5n")
+
+[node name="Level3" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="Level3"]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 359.0
+offset_right = 774.5532
+offset_bottom = 488.0
+texture = ExtResource("6_6gx38")
+
+[node name="Level4" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level5" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level6" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level7" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level8" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level9" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Level10" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="Level10"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="Level2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="Level3" to="." method="_on_level_3_pressed"]

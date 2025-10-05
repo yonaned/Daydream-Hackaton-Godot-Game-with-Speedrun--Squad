@@ -1,0 +1,60 @@
+[gd_scene load_steps=7 format=3 uid="uid://3nvmqqpqbtd5"]
+
+[ext_resource type="Script" uid="uid://bgg0bnpg7jkl7" path="res://scenes/UI/gameover.gd" id="1_teqwg"]
+[ext_resource type="Texture2D" uid="uid://cx6fjaicxgqo5" path="res://UIAssets/gameover/gameover.png" id="1_wjqpn"]
+[ext_resource type="Texture2D" uid="uid://clwkdx8ciicof" path="res://UIAssets/gameover/Group 5.png" id="2_jdsq4"]
+[ext_resource type="Texture2D" uid="uid://dspwk3x5bjpao" path="res://UIAssets/gameover/Gameovertxt.png" id="3_xxxwk"]
+[ext_resource type="Texture2D" uid="uid://cj2ujpvewce8a" path="res://UIAssets/gameover/restart.png" id="4_teqwg"]
+[ext_resource type="Texture2D" uid="uid://d4dlujfjrf3j" path="res://UIAssets/gameover/gotohome.png" id="5_eoi05"]
+
+[node name="Gameover" type="Node"]
+script = ExtResource("1_teqwg")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_wjqpn")
+
+[node name="Group5" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(603, 347)
+scale = Vector2(0.8246154, 0.8246154)
+texture = ExtResource("2_jdsq4")
+
+[node name="Gameovertxt" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(584, 196)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("3_xxxwk")
+
+[node name="restart" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="restart"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 421.0
+offset_top = 282.0
+offset_right = 755.0
+offset_bottom = 376.0
+texture = ExtResource("4_teqwg")
+
+[node name="gotohome" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="TextureRect" type="TextureRect" parent="gotohome"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 421.0
+offset_top = 402.0
+offset_right = 755.0
+offset_bottom = 496.0
+texture = ExtResource("5_eoi05")
+
+[connection signal="pressed" from="restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="gotohome" to="." method="_on_gotohome_pressed"]
